@@ -1,6 +1,6 @@
 # Mahadev Kirana storefront
 
-A lightweight, mobile-friendly grocery storefront for Mahadev Kirana at Anil Newas, Naikwadi, Kongaon, Bhiwandi, Thane. It uses no build tools or third-party packages; open `index.html` in a browser to preview it.
+A lightweight, mobile-friendly grocery storefront for Mahadev Kirana at Anil Newas, Naikwadi, Kongaon, Bhiwandi, Thane 421311. It uses no build tools or third-party packages; open `index.html` in a browser to preview it.
 
 ## Ordering flow
 
